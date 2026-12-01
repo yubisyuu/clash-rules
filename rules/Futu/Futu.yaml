@@ -1,10 +1,9 @@
 # NAME: Futu
 # AUTHOR: yubisyuu
-# SOURCE: 自建。逐域名 DoH 解析 + TLS 证书 O 字段核验 + iOS/Android 实测补漏；交叉源 blackmatrix7 Proxy_Classical、proxyBug/tigertrade-moomoo-rules、v2fly geosite:futu
+# SOURCE: 自建。逐域名 DoH 解析 + TLS 证书 O 字段核验 + iOS 实测补漏；交叉源 blackmatrix7 Proxy_Classical、proxyBug/tigertrade-moomoo-rules、v2fly geosite:futu
 # DOMAIN-SUFFIX: 26
 # DOMAIN: 1
-# IP-CIDR: 9
-# TOTAL: 36
+# TOTAL: 27
 payload:
 - DOMAIN-SUFFIX,futu.co.jp
 - DOMAIN-SUFFIX,futu.com
@@ -33,21 +32,3 @@ payload:
 - DOMAIN-SUFFIX,moomooequity.com
 - DOMAIN-SUFFIX,moomootrustee.com
 - DOMAIN,shortsgp.im.qcloud.com
-- IP-CIDR,42.193.128.207/32,no-resolve
-- IP-CIDR,42.194.152.250/32,no-resolve
-- IP-CIDR,43.132.138.67/32,no-resolve
-- IP-CIDR,43.153.233.15/32,no-resolve
-- IP-CIDR,43.153.233.178/32,no-resolve
-- IP-CIDR,101.32.198.91/32,no-resolve
-- IP-CIDR,119.91.245.125/32,no-resolve
-- IP-CIDR,124.156.233.215/32,no-resolve
-- IP-CIDR,170.106.201.247/32,no-resolve
-- IP-CIDR,42.193.128.234/32,no-resolve
-- IP-CIDR,43.153.249.33/32,no-resolve
-- IP-CIDR,43.163.16.28/32,no-resolve
-- IP-CIDR,43.163.17.223/32,no-resolve
-- IP-CIDR,43.163.17.229/32,no-resolve
-- IP-CIDR,106.55.66.56/32,no-resolve
-- IP-CIDR,114.132.28.66/32,no-resolve
-- IP-CIDR,119.91.245.213/32,no-resolve
-- IP-CIDR,170.106.201.73/32,no-resolve
