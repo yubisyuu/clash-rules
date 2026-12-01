@@ -1,34 +1,39 @@
 # NAME: Futu
 # AUTHOR: yubisyuu
-# SOURCE: 自建。逐域名 DoH 解析 + TLS 证书 O 字段核验；交叉源 blackmatrix7 Proxy_Classical、proxyBug/tigertrade-moomoo-rules、v2fly geosite:futu
-# DOMAIN-SUFFIX: 28
-# TOTAL: 28
+# SOURCE: 自建。逐域名 DoH 解析 + TLS 证书 O 字段核验 + iOS/Android 实测补漏；交叉源 blackmatrix7 Proxy_Classical、proxyBug/tigertrade-moomoo-rules、v2fly geosite:futu
+# DOMAIN-SUFFIX: 26
+# DOMAIN: 1
+# IP-CIDR: 4
+# TOTAL: 31
 payload:
-  - DOMAIN-SUFFIX,cdn.futustatic.com
-  - DOMAIN-SUFFIX,collect.fututrade.com
-  - DOMAIN-SUFFIX,futu.co.jp
-  - DOMAIN-SUFFIX,futu.com
-  - DOMAIN-SUFFIX,futu.link
-  - DOMAIN-SUFFIX,futuapi.com
-  - DOMAIN-SUFFIX,futuesop.com
-  - DOMAIN-SUFFIX,futufin.com
-  - DOMAIN-SUFFIX,futuglobal.com
-  - DOMAIN-SUFFIX,futuhk.com
-  - DOMAIN-SUFFIX,futuhk1.com
-  - DOMAIN-SUFFIX,futuhk2.com
-  - DOMAIN-SUFFIX,futuhkapp.com
-  - DOMAIN-SUFFIX,futuholdings.com
-  - DOMAIN-SUFFIX,futuinc.com
-  - DOMAIN-SUFFIX,futuniuniu.com
-  - DOMAIN-SUFFIX,futunn.com
-  - DOMAIN-SUFFIX,futusg.com
-  - DOMAIN-SUFFIX,futustatic.com
-  - DOMAIN-SUFFIX,fututrade.com
-  - DOMAIN-SUFFIX,fututrustee.com
-  - DOMAIN-SUFFIX,moomoo.app
-  - DOMAIN-SUFFIX,moomoo.com
-  - DOMAIN-SUFFIX,moomoo.sg
-  - DOMAIN-SUFFIX,moomoobull.com
-  - DOMAIN-SUFFIX,moomooequity.com
-  - DOMAIN-SUFFIX,moomootrustee.com
-  - DOMAIN-SUFFIX,static.futunn.com
+- DOMAIN-SUFFIX,futu.co.jp
+- DOMAIN-SUFFIX,futu.com
+- DOMAIN-SUFFIX,futu.link
+- DOMAIN-SUFFIX,futuapi.com
+- DOMAIN-SUFFIX,futuesop.com
+- DOMAIN-SUFFIX,futufin.com
+- DOMAIN-SUFFIX,futuglobal.com
+- DOMAIN-SUFFIX,futuhk.com
+- DOMAIN-SUFFIX,futuhk1.com
+- DOMAIN-SUFFIX,futuhk2.com
+- DOMAIN-SUFFIX,futuhkapp.com
+- DOMAIN-SUFFIX,futuhn.com
+- DOMAIN-SUFFIX,futuholdings.com
+- DOMAIN-SUFFIX,futuinc.com
+- DOMAIN-SUFFIX,futuniuniu.com
+- DOMAIN-SUFFIX,futunn.com
+- DOMAIN-SUFFIX,futusg.com
+- DOMAIN-SUFFIX,futustatic.com
+- DOMAIN-SUFFIX,fututrade.com
+- DOMAIN-SUFFIX,fututrustee.com
+- DOMAIN-SUFFIX,moomoo.app
+- DOMAIN-SUFFIX,moomoo.com
+- DOMAIN-SUFFIX,moomoo.sg
+- DOMAIN-SUFFIX,moomoobull.com
+- DOMAIN-SUFFIX,moomooequity.com
+- DOMAIN-SUFFIX,moomootrustee.com
+- DOMAIN,shortsgp.im.qcloud.com
+- IP-CIDR,42.194.152.250/32,no-resolve
+- IP-CIDR,43.132.138.67/32,no-resolve
+- IP-CIDR,43.153.233.178/32,no-resolve
+- IP-CIDR,119.91.245.125/32,no-resolve
