@@ -3,8 +3,8 @@
 # SOURCE: 自建。逐域名 DoH 解析 + TLS 证书 O 字段核验 + iOS/Android 实测补漏；交叉源 blackmatrix7 Proxy_Classical、proxyBug/tigertrade-moomoo-rules、v2fly geosite:futu
 # DOMAIN-SUFFIX: 26
 # DOMAIN: 1
-# IP-CIDR: 4
-# TOTAL: 31
+# IP-CIDR: 9
+# TOTAL: 36
 payload:
 - DOMAIN-SUFFIX,futu.co.jp
 - DOMAIN-SUFFIX,futu.com
@@ -33,7 +33,12 @@ payload:
 - DOMAIN-SUFFIX,moomooequity.com
 - DOMAIN-SUFFIX,moomootrustee.com
 - DOMAIN,shortsgp.im.qcloud.com
+- IP-CIDR,42.193.128.207/32,no-resolve
 - IP-CIDR,42.194.152.250/32,no-resolve
 - IP-CIDR,43.132.138.67/32,no-resolve
+- IP-CIDR,43.153.233.15/32,no-resolve
 - IP-CIDR,43.153.233.178/32,no-resolve
+- IP-CIDR,101.32.198.91/32,no-resolve
 - IP-CIDR,119.91.245.125/32,no-resolve
+- IP-CIDR,124.156.233.215/32,no-resolve
+- IP-CIDR,170.106.201.247/32,no-resolve
