@@ -1,0 +1,11 @@
+# NAME: HSBC
+# AUTHOR: yubisyuu
+# SOURCE: 自建。基于汇丰香港及投资全速易 iOS 隐私报告实测提取
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+payload:
+- DOMAIN,aa.online-metrix.net
+- DOMAIN-SUFFIX,hsbc.com
+- DOMAIN-SUFFIX,hsbc.com.hk
+- DOMAIN-SUFFIX,zimperium.com
